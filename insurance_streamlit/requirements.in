@@ -1,0 +1,4 @@
+-c ../requirements.txt
+streamlit>=1.54.0
+snowflake-ml-python
+snowflake-snowpark-python
