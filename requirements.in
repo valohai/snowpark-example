@@ -1,0 +1,7 @@
+pandas
+snowflake-connector-python[pandas]
+snowflake-snowpark-python>=1.53.0
+valohai-utils
+snowflake-ml-python
+snowflake-telemetry-python
+streamlit>=1.54.0
